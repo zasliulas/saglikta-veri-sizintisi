@@ -1,0 +1,5 @@
+﻿Dataset,Rows,Features,Duplicate Rows,Missing Values,Class 0,Class 1,Class 1 Rate
+UCI Cleveland,303,13,0,6,164,139,45.87458745874587
+Kaggle Heart,1025,13,723,0,526,499,48.68292682926829
+Kaggle Heart (Unique),302,13,0,0,164,138,45.6953642384106
+Pima Diabetes,768,8,0,0,500,268,34.89583333333333

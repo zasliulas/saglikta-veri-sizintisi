@@ -1,0 +1,21 @@
+﻿Dataset,Scenario,Seed,Train Size,Internal Size,External Size,Internal Overlap Groups,Internal Overlap Rows,Internal Overlap Rate,External Overlap
+Kaggle Heart,Duplicate Leakage,42,654,164,61,116,152,0.926829268292683,0
+Kaggle Heart,Clean Baseline,42,192,49,61,0,0,0.0,0
+Kaggle Heart,Duplicate Leakage,10,654,164,61,126,161,0.9817073170731707,0
+Kaggle Heart,Clean Baseline,10,192,49,61,0,0,0.0,0
+Kaggle Heart,Duplicate Leakage,20,654,164,61,119,161,0.9817073170731707,0
+Kaggle Heart,Clean Baseline,20,192,49,61,0,0,0.0,0
+Kaggle Heart,Duplicate Leakage,30,654,164,61,123,154,0.9390243902439024,0
+Kaggle Heart,Clean Baseline,30,192,49,61,0,0,0.0,0
+Kaggle Heart,Duplicate Leakage,40,654,164,61,118,148,0.9024390243902439,0
+Kaggle Heart,Clean Baseline,40,192,49,61,0,0,0.0,0
+Kaggle Heart,Duplicate Leakage,50,654,164,61,120,158,0.9634146341463414,0
+Kaggle Heart,Clean Baseline,50,192,49,61,0,0,0.0,0
+Kaggle Heart,Duplicate Leakage,60,654,164,61,130,158,0.9634146341463414,0
+Kaggle Heart,Clean Baseline,60,192,49,61,0,0,0.0,0
+Kaggle Heart,Duplicate Leakage,70,654,164,61,119,161,0.9817073170731707,0
+Kaggle Heart,Clean Baseline,70,192,49,61,0,0,0.0,0
+Kaggle Heart,Duplicate Leakage,80,654,164,61,124,158,0.9634146341463414,0
+Kaggle Heart,Clean Baseline,80,192,49,61,0,0,0.0,0
+Kaggle Heart,Duplicate Leakage,90,654,164,61,129,164,1.0,0
+Kaggle Heart,Clean Baseline,90,192,49,61,0,0,0.0,0
